@@ -1,0 +1,13 @@
+build/
+install/
+log/
+
+*.bag
+*.db3
+.env
+.vscode/
+
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
